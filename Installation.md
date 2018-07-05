@@ -17,13 +17,6 @@ $ java -jar ./target/monitoring.jar
 # Dev environment
 $ java -jar -Dspring.profiles.active=dev ./target/monitoring.jar
 ```
-### Configuration
-
-With the default Spring profile the backend
-
-* use an H2 in memory database
-* load all widgets from GitHub
-* Use Database user access
 
 ## Frontend application (using YARN)
 
