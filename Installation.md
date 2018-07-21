@@ -32,7 +32,7 @@ $ cd frontend
 $ yarn install
 
 ## Run the project
-$ yarn start
+$ ng serve --open
 ```
 
 The application is accessible on <http://localhost:4200/>  
@@ -52,7 +52,7 @@ $ cd frontend
 $ npm install
 
 ## Run the project
-$ npm start
+$ ng serve --open
 ```
 
 The application is accessible on <http://localhost:4200/>  
