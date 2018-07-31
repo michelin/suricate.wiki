@@ -38,7 +38,7 @@ $ ng serve --open
 The application is accessible on <http://localhost:4200/>  
 If you have no access create a new account on the application.
 
-## Frontend application (using NPM)
+## (deprecated) Frontend application (using NPM)
 
 1. Download and install [NodeJs](https://nodejs.org/en/download/) (this soft allow you to use NPM packages)
 2. Run the following commands
