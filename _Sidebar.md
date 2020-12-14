@@ -5,5 +5,5 @@
 1. [[Installation]]
 2. [[Configuration]]
 
-** Other settings **
-3. [[IDE Tips]]
+**Other settings**
+1. [[IDE Tips]]
