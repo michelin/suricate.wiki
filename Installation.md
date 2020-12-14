@@ -1,4 +1,4 @@
-In this tutorial, we describe how to setup your local development environment
+In this tutorial, we describe how to setup your local development environment.
 
 ## Requirements 
 
