@@ -7,46 +7,18 @@ To set up a local development environment, you need to have:
 * Maven. Download it from [the official website](https://maven.apache.org/download.cgi) and follow [this tutorial](https://maven.apache.org/guides/getting-started/windows-prerequisites.html) to install it
 * Node.js (10.13.x/12.11.x or later minor version) and npm on your machine. Follow [this tutorial](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) to install them.
 
-## Back-End application
+## Step 1: Setup local environment
+Clone the repository, switch to the latest developer portal release, and install Back-End & Front-End dependencies.
 
-1. Download and install [maven](https://maven.apache.org/download.cgi)
-2. From the <em>Suricate</em> folder, run the following commands
-
-```bash
-# Build the archive
-$ mvn package
-
-# Run project
-$ java -jar ./target/monitoring.jar
-```
-
-## Front-End application
-### Using YARN
-
-1. Download and install [Yarn](https://yarnpkg.com/latest.msi)
-2. From the <em>Suricate</em> folder, run the following commands
+Before you run the code below, check the current release tag in the Releases section of the repository and replace the sample v2.3.1 value below with it.
 
 ```bash
-# Import dependencies
-$ yarn install
-
-# Run the project
-$ ng serve --open
-```
-
-## Frontend application
-### Using NPM
-
-1. Download and install [NodeJs](https://nodejs.org/en/download/)
-2. From the <em>Suricate</em> folder, run the following commands
-
-```bash
-# Import dependencies
-$ npm install
-
-# Run the project
-$ ng serve --open
+git clone https://github.com/suricate-io/suricate.git
+cd suricate
+git checkout v2.3.1
+mvn package
+npm install
 ```
 
 The application is accessible on <http://localhost:4200/>  
-If you have no access create a new account on the application.
+If you have no access yet, create a new account on the application.
