@@ -1,57 +1,41 @@
-## Backend application
+## Back-End application
 
 1. Download and install [maven](https://maven.apache.org/download.cgi)
-2. Run the following commands
+2. From the <em>Suricate</em> folder, run the following commands
 
 ```bash
-### Under "suricate" folder
-## Switch to backend project
-$ cd backend
-
-## Create the binary
+# Build the archive
 $ mvn package
 
-## Run project
-# Default environment
+# Run project
 $ java -jar ./target/monitoring.jar
-# Dev environment
-$ java -jar -Dspring.profiles.active=dev ./target/monitoring.jar
 ```
 
-## Frontend application (using YARN)
+## Front-End application
+### Using YARN
 
-1. Download and install [Yarn](https://yarnpkg.com/latest.msi) (this soft allow you to use NPM packages)
-2. Run the following commands
+1. Download and install [Yarn](https://yarnpkg.com/latest.msi)
+2. From the <em>Suricate</em> folder, run the following commands
 
 ```bash
-### Under "suricate" folder
-## Switch to frontend project
-$ cd frontend
-
-## import dependencies
+# Import dependencies
 $ yarn install
 
-## Run the project
+# Run the project
 $ ng serve --open
 ```
 
-The application is accessible on <http://localhost:4200/>  
-If you have no access create a new account on the application.
+## Frontend application
+### Using NPM
 
-## (deprecated) Frontend application (using NPM)
-
-1. Download and install [NodeJs](https://nodejs.org/en/download/) (this soft allow you to use NPM packages)
-2. Run the following commands
+1. Download and install [NodeJs](https://nodejs.org/en/download/)
+2. From the <em>Suricate</em> folder, run the following commands
 
 ```bash
-### Under "suricate" folder
-## Switch to frontend project
-$ cd frontend
-
-## import dependencies
+# Import dependencies
 $ npm install
 
-## Run the project
+# Run the project
 $ ng serve --open
 ```
 
