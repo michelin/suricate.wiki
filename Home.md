@@ -3,7 +3,6 @@
 You'll find lot of information here :
 
 ### 🔧 Technical
-* [[Architecture]]
 * [[IDE Tips]]
 * [[Installation]]
 
