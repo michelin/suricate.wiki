@@ -1,4 +1,4 @@
-⚡️ **Welcome to the suricate wiki!** ⚡️
+# ⚡️ Welcome to the suricate wiki! ⚡️
 
 You'll find lot of information here :
 
