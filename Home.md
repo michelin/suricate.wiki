@@ -8,5 +8,5 @@ In this documentation we describe how to self-host and manage your own Suricate 
 * [[Installation]] - learn how to set up a local development environment and run a self-hosted Suricate instance.
 * [[Configuration]] - configure the application before running it.
 
-### External settings
+### 🤸‍♂️ Other settings
 * [[IDE Tips]] - some IDE good practices to apply before contributing to the project.
