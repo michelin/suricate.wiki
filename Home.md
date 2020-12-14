@@ -1,12 +1,12 @@
-# ⚡️ Welcome to the suricate wiki! ⚡️
+# ⚡️ Welcome to the Suricate wiki ⚡️
 
 ![Suricate dashboard](media/dashboard.png)
 
-You'll find lot of information here :
+In this documentation we describe how to self-host and manage your own Suricate instance.
 
-### 🔧 Technical
-* [[IDE Tips]]
+### 🔧 Self-host Suricate
 * [[Installation]]
+* [[IDE Tips]]
 
 ### 📜 Functional
 * [[Functional Presentation]]
