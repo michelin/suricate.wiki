@@ -1,71 +1,73 @@
-With the default Spring profile the backend
+In this tutorial, we describe how to configure the Suricate application before running it.
 
-* use an H2 in memory database
-* load all widgets from GitHub
-* Use Database user access
+## 📙 Default configuration
+With the default Spring profile, the Back-End :
 
-### Dev Mode
+* Uses a H2 in memory database by activating the _application-h2.yml_ configuration file. 
+* Uses database for the user's authentication.
 
-In development you can override some configurations :
+## 🛢 Database configuration 
+It is possible for the Back-End to run with different DBMS. The DBMS currently supported are :
+* H2
+* PostgreSQL
 
-* Database
-* Authentication provider
-* Widget folder path
-
-##### Using profiles
-
-When launching the backend with *-Dspring.profiles.active=#env#* argument
-
-1. If *widgets.local.folderPath* in *resources/application-#env#.yml* is not blank, the repository used is the local one
-2. Else we get the repository from GitHub
-
-### Database
-
-With the default properties an H2-Console is available :
-
-* URL : *<http://localhost:8080/h2-console>*
-* Database access : *jdbc:h2:mem:dev;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE*
-* Database Username : *sa*
-* Database Password :
-
-You can override database properties by uncommenting and filling the following lines (file : resources/application-dev.yml)
+You can define the DBMS that you want to use in the _application.yml_ with the `spring.profiles.active` parameter :
 
 ```YAML
-# datasource:
-#   url:
-#   driverClassName:
-#   username:
-#   password:
+spring:
+  profiles:
+    ### Provider should be 'h2' or 'postgresql'
+    active: 
 ```
 
-### Authentication provider
+The matching _application-DBMS.yml_ file will be picked up.
 
-Two types of authentication providers has been implemented : LDAP and DATABASE  
-By default authentication is set to DATABASE
-
-You can override these properties by changing *database* to *ldap* in the following lines (file : resources/application-dev.yml) and by uncommenting and filling the ldap properties
-
-``` YAML
-### Security (ldap | database) ###
-provider: database
-###   LDAP Authentication   ###
-# ldap:
-#  url:
-#  userSearchFilter:
-#  firstNameAttributName:
-#  lastNameAttributName:
-#  mailAttributName:
-```
-
-### Widgets Management
-
-In development it could be easier to have the Widget repository in local follow the steps if you want to manage it locally :
-
-1. Clone the repo from GitHub : *[Widget Repository](https://github.com/suricate-io/widgets)*
-2. Open the file in backend project located at : *resources/application-dev.yml*
-3. Add the Widget Repository path to the following line : *widgets.local.folderPath:*
+In the matching _application-DBMS.yml_, fill the datasource properties : 
 
 ```YAML
-#### Example :
-widgets.local.folderPath: C:\\my\\widget\\folder\\path
+spring:
+  datasource:
+    url:
+    username:
+    password:
 ```
+
+🗒 Note : The _application-DBMS.yml_ files will activate Flyway to automatically set up the database structure (tables, constraints, etc) and the minimum required functional data. For PostgreSQL, the schema to use needs to be created manually.
+
+## 📘 Authentication configuration
+Two types of authentication can be used : LDAP or DATABASE.
+Authentication mode is defined by the following Spring property : 
+
+```YAML
+application:
+  authentication:
+    ### Provider should be 'database' or 'ldap'
+    provider:
+```
+
+If the authentication mode is :
+* `database`: no additional configuration is required. 
+* `ldap`: the following additional Spring parameters are required :
+
+```YAML
+application:
+  authentication:
+    ldap:
+      url:
+      userSearchFilter:
+      firstNameAttributName:
+      lastNameAttributName:
+      mailAttributName:
+      username:
+      password:
+      userSearchBase:
+```
+
+## 📓 Custom configuration
+You can override the Spring properties by creating your own _application-custom.yml_ properties file then by activating your custom file with the following JVM options : 
+
+```
+-Dspring.profiles.active=default,postgresql,custom
+```
+
+This will pick up the _application.yml_ file, the _application-postgresql.yml_ file and finally your _application-custom.yml_ file with your overriding properties.
