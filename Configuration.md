@@ -32,7 +32,7 @@ spring:
     password:
 ```
 
-🗒 Note : The _application-DBMS.yml_ files will activate Flyway to automatically set up the database structure (tables, constraints, etc) and the minimum required functional data. For PostgreSQL, the schema to use needs to be created manually.
+🗒 Note : The _application-DBMS.yml_ files will activate Flyway to automatically set up the database structure (tables, constraints, etc) and the minimum required functional data.
 
 ## 📘 Authentication configuration
 Two types of authentication can be used : LDAP or DATABASE.
