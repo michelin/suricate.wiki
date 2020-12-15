@@ -19,6 +19,3 @@ git checkout v2.3.1
 mvn package
 npm install
 ```
-
-The application is accessible on <http://localhost:4200/>  
-If you have no access yet, create a new account on the application.
