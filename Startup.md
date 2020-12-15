@@ -26,7 +26,7 @@ If the authentication mode selected during the configuration step is :
 * _ldap_ : you can immediately sign in with your ldap credentials.
 * _database_ : you have to sign up before sign in.
 
-## Step 4 : Repositories configuration
+## 💾 Step 4 : Repositories configuration
 
 When you start the application for the first time, you need to configure a repository of widgets. 
 
