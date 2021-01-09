@@ -32,7 +32,7 @@ When you start the application for the first time, you need to configure a repos
 
 From the _repositories_ tab, add a new repository. It is possible to add a local repository or a remote repository (GitLab, GitHub).
 
-If you have no local repository, you can use the Open Source repository from GitHub : https://github.com/suricate-io/widgets. Here is the configuration to set in Suricate : 
+If you have no repository yet, feel free to create your own widgets repository by following [the widgets wiki](https://github.com/suricate-io/widgets/wiki) or use [the official Open Source widgets GitHub repository](https://github.com/suricate-io/widgets). Here is the configuration to set in Suricate : 
 
 ```
 Name: Whatever name you want
