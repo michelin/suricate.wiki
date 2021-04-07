@@ -63,7 +63,7 @@ application:
       userSearchBase:
 ```
 
-## 📓 Custom configuration
+## 📓 Custom configuration (recommended)
 You can override the Spring properties by creating your own _application-custom.yml_ properties file then by activating your custom file with the following JVM options : 
 
 ```
@@ -71,3 +71,5 @@ You can override the Spring properties by creating your own _application-custom.
 ```
 
 This will pick up the _application.yml_ file, the _application-postgresql.yml_ file and finally your _application-custom.yml_ file with your overriding properties.
+
+This method is recommended so you do not have to modify the _application.yml_ and the _application-postgresql.yml_ files from the sources, but only your own _application-custom.yml_ file.
