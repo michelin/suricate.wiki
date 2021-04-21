@@ -10,12 +10,12 @@ To set up a local development environment, you need to have:
 ## 🔧 Step 1: Setup local environment
 Clone the repository, switch to the latest developer portal release, and install Back-End & Front-End dependencies.
 
-Before you run the code below, check the current release tag in the Releases section of the repository and replace the sample v2.3.1 value below with it.
+Before you run the code below, check the current release tag in the Releases section of the repository and replace the sample v2.x.x value below with it.
 
 ```bash
 git clone https://github.com/suricate-io/suricate.git
 cd suricate
-git checkout v2.3.1
+git checkout v2.x.x
 mvn package
 npm install
 ```
