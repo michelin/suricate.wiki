@@ -69,7 +69,7 @@ To not modify the _application.yml_ file and the _application-DBMS.yml_ from the
 
 With this _application-custom.yml_ file, you can override the Spring properties that you want, such as the database properties or the authentication properties:
 
-```
+```YAML
 spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/myDatabase?currentSchema=mySchema
