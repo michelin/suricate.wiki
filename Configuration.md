@@ -64,12 +64,39 @@ application:
 ```
 
 ## 📓 Custom configuration (recommended)
-You can override the Spring properties by creating your own _application-custom.yml_ properties file then by activating your custom file with the following JVM options : 
+
+To not modify the _application.yml_ file and the _application-DBMS.yml_ from the sources, it is recommended to create your own _application-custom.yml_ file outside of the project.
+
+With this _application-custom.yml_ file, you can override the Spring properties that you want, such as the database properties or the authentication properties:
+
+```
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/myDatabase?currentSchema=mySchema
+    username: myUsername
+    password: myPassword
+
+application:
+  authentication:
+    provider: ldap
+    ldap:
+      url: ldap://myLdapUrl.com:8080
+      userSearchFilter: (&(uid={0})(objectclass=inetOrgPerson))
+      firstNameAttributName: givenName
+      lastNameAttributName: sn
+      mailAttributName: mail
+```
+
+You need to specify to the application the path where to find the _application-custom.yml_ file with the following JVM option:
+
+```
+-Dspring.config.location=classpath:\,file:C:\MyCustomConfigurationFolder\
+```
+
+You need to activate the _application-custom.yml_ file with the following JVM option:
 
 ```
 -Dspring.profiles.active=default,postgresql,custom
 ```
 
-This will pick up the _application.yml_ file, the _application-postgresql.yml_ file and finally your _application-custom.yml_ file with your overriding properties.
-
-This method is recommended so you do not have to modify the _application.yml_ and the _application-postgresql.yml_ files from the sources, but only your own _application-custom.yml_ file.
+This will pick up the _application.yml_ file, the _application-postgresql.yml_ file and finally your _application-custom.yml_ file which will override the properties of both previous files.
