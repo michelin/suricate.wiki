@@ -46,7 +46,7 @@ application:
 ```
 
 If the authentication mode is :
-* `database`: no additional configuration is required. 
+* `database`: it's ready to use. No additional configuration is required. 
 * `ldap`: the following additional Spring parameters are required :
 
 ```YAML
