@@ -3,8 +3,10 @@ In this tutorial, we describe how to configure the Suricate application before r
 ## 📙 Default configuration
 With the default Spring profile, the Back-End :
 
-* Uses a H2 in memory database by activating the _application-h2.yml_ configuration file. 
+* Uses a H2 file database by activating the _application-h2.yml_ configuration file. 
 * Uses database for the user's authentication.
+
+No additional configuration is required to run with this mode. It's run ready !
 
 ## 🛢 Database configuration 
 It is possible for the Back-End to run with different DBMS. The DBMS currently supported are :
