@@ -65,7 +65,7 @@ application:
       userSearchBase:
 ```
 
-## 📓 Custom configuration (recommended)
+## 📓 Custom configuration
 
 To not modify the _application.yml_ file and the _application-DBMS.yml_ from the sources, it is recommended to create your own _application-custom.yml_ file outside of the project.
 
