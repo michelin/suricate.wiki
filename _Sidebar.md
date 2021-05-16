@@ -10,5 +10,5 @@
 2. [[Configuration]]
 3. [[Startup]]
 
-## Other settings
+## 🤸‍♂️ Other settings
 1. [[IDE Tips]]
