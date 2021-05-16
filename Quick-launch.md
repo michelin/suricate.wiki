@@ -1,0 +1,1 @@
+In this tutorial, we describe how to quickly run the Suricate application from the released archives.
