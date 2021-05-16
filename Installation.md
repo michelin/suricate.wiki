@@ -16,7 +16,7 @@ To set up a local development environment, you need to have:
 ```bash
 git clone https://github.com/suricate-io/suricate.git
 cd suricate
-git checkout v2.x.x # The latest tag should be used
+git checkout v2.x.x # Checkout the latest tag
 mvn package
 npm install
 ```
