@@ -5,7 +5,7 @@ In this tutorial, we describe how to quickly run the Suricate application from t
 To run the released archives of Suricate, you need to have:
 
 * Java 8. You can download the AdoptOpenJDK distribution [here](https://adoptopenjdk.net/).
-* The latest release of Suricate. You can download it [here](https://github.com/michelin/suricate/releases/latest).
+* The latest released archive of Suricate. You can download it [here](https://github.com/michelin/suricate/releases/latest).
 
 ## 💨 Quick launch
 
