@@ -3,12 +3,12 @@
 ## 🏃 Getting started
 
 ### Quick launch
-1. [[Run the released application]]
+[[Run the released application]]
 
 ### Developer environment
-1. [[Installation]]
-2. [[Configuration]]
-3. [[Startup]]
+[[Installation]]
+[[Configuration]]
+[[Startup]]
 
 ## 🤸‍♂️ Other settings
-1. [[IDE Tips]]
+[[IDE Tips]]
