@@ -8,7 +8,7 @@ In this documentation we describe how to self-host and manage your own Suricate 
 
 ### Quick launch
 
-* [[Run]] - quickly run the Suricate application from the released archives.
+* [[Run the released application]] - quickly run the Suricate application from the released archives.
 
 ### Developer environment 
 
