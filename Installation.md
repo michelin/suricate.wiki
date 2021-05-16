@@ -8,14 +8,15 @@ To set up a local development environment, you need to have:
 * Node.js (10.13.x/12.11.x or later minor version) and npm on your machine. Follow [this tutorial](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) to install them.
 
 ## 🔧 Step 1: Setup local environment
-Clone the repository, switch to the latest developer portal release, and install Back-End & Front-End dependencies.
 
-Before you run the code below, check the current release tag in the Releases section of the repository and replace the sample v2.x.x value below with it.
+* Clone the repository
+* Switch to [the latest released tag](https://github.com/michelin/suricate/releases/latest)
+* Install the Back-End & Front-End dependencies.
 
 ```bash
 git clone https://github.com/suricate-io/suricate.git
 cd suricate
-git checkout v2.x.x
+git checkout v2.x.x # The latest tag should be used
 mvn package
 npm install
 ```
