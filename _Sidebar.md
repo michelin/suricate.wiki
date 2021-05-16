@@ -1,6 +1,6 @@
 [[Home]]
 
-## Getting started
+## 🏃 Getting started
 
 ### Quick launch
 1. [[Run the released application]]
