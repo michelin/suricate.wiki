@@ -1,11 +1,14 @@
 [[Home]]
 
-**Getting started**
+## Getting started
 
-1. [[Quick launch]]
-2. [[Installation]]
-3. [[Configuration]]
-4. [[Startup]]
+### Quick launch
+1. [[Run the released application]]
 
-**Other settings**
+### Developer environment
+1. [[Installation]]
+2. [[Configuration]]
+3. [[Startup]]
+
+## Other settings
 1. [[IDE Tips]]
