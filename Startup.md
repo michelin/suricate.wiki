@@ -2,16 +2,15 @@ In this tutorial, we describe how to start your local Suricate application.
 
 ## 👨‍🚒 Step 1: Start the Back-End
 
-Start the Back-End direclty from your IDE or by running the command : 
+Start the Back-End directly from your IDE or by running the command : 
 
 ```bash
-cd suricate/target
-java -jar suricate.war
+java -jar target/suricate.jar
 ```
 
 ## 👩‍💼 Step 2: Start the Front-End
 
-Start the Front-End direclty from your IDE or by running the command : 
+Start the Front-End directly from your IDE or by running the command : 
 
 ```bash
 cd suricate
