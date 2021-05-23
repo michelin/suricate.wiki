@@ -15,6 +15,6 @@ Suricate is released as a JAR archive containing the both Front-End and Back-End
 java -jar suricate.jar
 ```
 
-The application is accessible on http://localhost:8080/
+The application is accessible on http://localhost:8080/.
 
 You can sign up to the application, then configure a widgets repository by following [the guide](https://github.com/michelin/suricate/wiki/Startup#-step-4--repositories-configuration).
