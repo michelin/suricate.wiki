@@ -3,7 +3,7 @@
 ## 🏃 Getting started
 
 ### Quick launch
-* [[Run the released application]]
+* [[Run the application]]
 
 ### Developer environment
 * [[Installation]]
