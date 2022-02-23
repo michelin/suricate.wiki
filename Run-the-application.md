@@ -6,7 +6,7 @@ To run the released archives of Suricate, you need to have:
 
 * Java 8. You can download the AdoptOpenJDK distribution [here](https://adoptopenjdk.net/).
 * The latest released archive of Suricate. You can download it [here](https://github.com/michelin/suricate/releases/latest).
-* A PostgreSQL database if needed (altough the app boots with an embedded H2 database by default)
+* A PostgreSQL database if needed (although the app boots with an embedded H2 database by default)
 
 Or
 
