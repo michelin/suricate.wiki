@@ -22,8 +22,10 @@ The application is accessible on <http://localhost:4200/>
 ## ✔ Step 3 : Authentication 
 
 If the authentication mode selected during the configuration step is :
-* _ldap_ : you can immediately sign in with your ldap credentials.
-* _database_ : you have to sign up before sign in.
+* _ldap_: you can immediately sign in with your ldap credentials.
+* _database_: you have to sign up before sign in.
+* _github_: you can immediately sign in with your GitHub account.
+* _gitlab_: you can immediately sign in with your GitLab account.
 
 ## 💾 Step 4 : Repositories configuration
 
