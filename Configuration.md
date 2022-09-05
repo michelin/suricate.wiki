@@ -85,19 +85,39 @@ It is possible to activate/deactivate a social login mode by adding/removing it 
 
 The login with GitHub requires the following properties:
 
-```
+```properties
 spring.security.oauth2.client.registration.github.client-id=<github_client_id>
 spring.security.oauth2.client.registration.github.client-secret=<github_client_id>
 ```
 
-#### GitHub
+#### GitLab
 
-The login with GitHub requires the following properties:
+The login with GitLab requires the following properties:
 
+With OIDC
+
+```properties
+spring.security.oauth2.client.registration.gitlab.client-id=<gitlab_client_id>
+spring.security.oauth2.client.registration.gitlab.client-secret=<gitlab_client_secret>
+spring.security.oauth2.client.registration.gitlab.authorization-grant-type=authorization_code
+spring.security.oauth2.client.registration.gitlab.redirect-uri=http://localhost:8080/login/oauth2/code/gitlab
+spring.security.oauth2.client.provider.gitlab.issuer-uri=https://gitlab.com
+spring.security.oauth2.client.registration.gitlab.scope=read_user,openid,profile,email
 ```
-spring.security.oauth2.client.registration.github.client-id=<github_client_id>
-spring.security.oauth2.client.registration.github.client-secret=<github_client_id>
+
+With OAuth2
+
+```properties
+spring.security.oauth2.client.registration.gitlab.client-id=<gitlab_client_id>
+spring.security.oauth2.client.registration.gitlab.client-secret=<gitlab_client_secret>
+spring.security.oauth2.client.registration.gitlab.authorization-grant-type=authorization_code
+spring.security.oauth2.client.registration.gitlab.redirect-uri=http://localhost:8080/login/oauth2/code/gitlab
+spring.security.oauth2.client.provider.gitlab.issuer-uri=https://gitlab.com
+spring.security.oauth2.client.registration.gitlab.scope=read_user
+spring.security.oauth2.client.provider.gitlab.user-info-uri=https://gitlab.com/api/v4/user
+spring.security.oauth2.client.provider.gitlab.user-name-attribute=username
 ```
+
 ## 📓 Custom configuration
 
 To not modify the _application.yml_ file and the _application-DBMS.yml_ from the sources, it is recommended to create your own _application-custom.yml_ file outside of the project.
