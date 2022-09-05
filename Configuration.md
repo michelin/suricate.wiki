@@ -118,6 +118,38 @@ spring.security.oauth2.client.provider.gitlab.user-info-uri=https://gitlab.com/a
 spring.security.oauth2.client.provider.gitlab.user-name-attribute=username
 ```
 
+#### Redirection to Front-End
+
+The social login relies on OAuth2/OIDC and is held by the Back-End. 
+After a successfull or failed authentication with a social network, the Back-End redirects to the Front-End.
+
+The Back-End uses the following methods to redirect to the Front-End, in this order:
+- a given _redirect_uri_ query parameter given by the Front-End to the Back-End in the authorization request (e.g http://localhost:8080/api/oauth2/authorization/github?redirect_uri=localhost:4200/login).
+- the referer in this authorization, but it can be hidden or lost after a redirection to the ID provider.
+- a default target URL, defined in the Back-End
+
+The first option is currently used. 
+
+The other options are defined by the following properties:
+
+```properties
+application.authentication.oauth2.defaultTargetUrl=http://localhost:4200/login
+application.authentication.oauth2.useReferer=false
+```
+
+#### Personal Access Token
+
+It is possible to generate personal access tokens from the application. The following properties are used for the generation and verification:
+
+```properties
+application.authentication.pat.prefix=sup
+application.authentication.pat.checksumSecret=changeit
+```
+
+Update the _checksumSecret_ with a different secret per environment.
+
+The _prefix_ is used by the application to identify the token type and parse it.
+
 ## 📓 Custom configuration
 
 To not modify the _application.yml_ file and the _application-DBMS.yml_ from the sources, it is recommended to create your own _application-custom.yml_ file outside of the project.
