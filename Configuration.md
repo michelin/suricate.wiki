@@ -42,9 +42,9 @@ Multiple types of authentication are available and can be activated or deactivat
 
 ### LDAP vs Database
 
-In Suricate, it is possible to log in either with a LDAP or a database after signing up.
+It is possible to log in either with a LDAP or a database (after a sign up step).
 
-Authentication mode is defined by the following Spring property : 
+These authentication modes are defined by the following property: 
 
 ```YAML
 application:
@@ -55,7 +55,7 @@ application:
 
 If the authentication mode is :
 * `database`: it's ready to use. No additional configuration is required. 
-* `ldap`: the following additional Spring parameters are required :
+* `ldap`: the following additional properties are required:
 
 ```YAML
 application:
@@ -73,7 +73,7 @@ application:
 
 ### Social login
 
-Suricate supports authentication with GitHub and GitLab through the following property : 
+Suricate supports authentication with GitHub and GitLab through the following property: 
 
 ```properties
 application.authentication.socialProviders=gitlab,github
