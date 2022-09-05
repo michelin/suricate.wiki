@@ -37,7 +37,13 @@ spring:
 🗒 Note : The _application-DBMS.yml_ files will activate Flyway to automatically set up the database structure (tables, constraints, etc) and the minimum required functional data.
 
 ## 📘 Authentication configuration
-Two types of authentication can be used : LDAP or DATABASE.
+
+Multiple types of authentication are available and can be activated or deactivated depending on your requirements.
+
+### LDAP vs Database
+
+In Suricate, it is possible to log in either with a LDAP or a database after signing up.
+
 Authentication mode is defined by the following Spring property : 
 
 ```YAML
@@ -65,6 +71,33 @@ application:
       userSearchBase:
 ```
 
+### Social login
+
+Suricate supports authentication with GitHub and GitLab through the following property : 
+
+```properties
+application.authentication.socialProviders=gitlab,github
+```
+
+It is possible to activate/deactivate a social login mode by adding/removing it from the property.
+
+#### GitHub
+
+The login with GitHub requires the following properties:
+
+```
+spring.security.oauth2.client.registration.github.client-id=<github_client_id>
+spring.security.oauth2.client.registration.github.client-secret=<github_client_id>
+```
+
+#### GitHub
+
+The login with GitHub requires the following properties:
+
+```
+spring.security.oauth2.client.registration.github.client-id=<github_client_id>
+spring.security.oauth2.client.registration.github.client-secret=<github_client_id>
+```
 ## 📓 Custom configuration
 
 To not modify the _application.yml_ file and the _application-DBMS.yml_ from the sources, it is recommended to create your own _application-custom.yml_ file outside of the project.
