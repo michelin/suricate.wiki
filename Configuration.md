@@ -144,7 +144,7 @@ By default, the user first name and last name is parsed from the ID provider con
 Suricate is also able to parse the first name and last name based on the case (upper/lower) with the following property: 
 
 ```properties
-application.authentication.socialProvidersConfig.gitlab.nameCaseParse=true
+application.authentication.socialProvidersConfig.<provider>.nameCaseParse=true
 ```
 
 ## Personal Access Token
