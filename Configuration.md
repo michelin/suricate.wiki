@@ -1,6 +1,4 @@
-In this tutorial, we describe how to configure the Suricate application before running it.
-
-## 📙 Default configuration
+# 📙 Default configuration
 With the default Spring profile, the Back-End :
 
 * Uses a H2 file database by activating the _application-h2.yml_ configuration file. 
@@ -8,7 +6,7 @@ With the default Spring profile, the Back-End :
 
 No additional configuration is required to run with this mode. It's run ready !
 
-## 🛢 Database configuration 
+# 🛢 Database configuration 
 It is possible for the Back-End to run with different DBMS. The DBMS currently supported are :
 * H2
 * PostgreSQL
@@ -36,11 +34,11 @@ spring:
 
 🗒 Note : The _application-DBMS.yml_ files will activate Flyway to automatically set up the database structure (tables, constraints, etc) and the minimum required functional data.
 
-## 📘 Authentication configuration
+# 📘 Authentication configuration
 
 Multiple types of authentication are available and can be activated or deactivated depending on your requirements.
 
-### LDAP vs Database
+## LDAP vs Database
 
 It is possible to log in either with a LDAP or a database (after a sign up step).
 
@@ -71,17 +69,19 @@ application:
       userSearchBase:
 ```
 
-### Social login
+## Social login
 
-Suricate supports authentication with GitHub and GitLab through the following property: 
+Suricate supports authentication with GitHub and GitLab.
+
+Social login configuration is carried by the "application-social-login.properties" file that can be activated by running the application with the `social-login` profile.
+
+When activated, it is possible to activate/deactivate a social login mode by adding/removing it from the property.
 
 ```properties
 application.authentication.socialProviders=gitlab,github
 ```
 
-It is possible to activate/deactivate a social login mode by adding/removing it from the property.
-
-#### GitHub
+### GitHub
 
 The login with GitHub requires the following properties:
 
@@ -90,7 +90,7 @@ spring.security.oauth2.client.registration.github.client-id=<github_client_id>
 spring.security.oauth2.client.registration.github.client-secret=<github_client_id>
 ```
 
-#### GitLab
+### GitLab
 
 The login with GitLab requires the following properties:
 
@@ -118,7 +118,7 @@ spring.security.oauth2.client.provider.gitlab.user-info-uri=https://gitlab.com/a
 spring.security.oauth2.client.provider.gitlab.user-name-attribute=username
 ```
 
-#### Redirection to Front-End
+### Redirection to Front-End
 
 The social login relies on OAuth2/OIDC and is held by the Back-End. 
 After a successfull or failed authentication with a social network, the Back-End redirects to the Front-End.
@@ -137,7 +137,17 @@ application.authentication.oauth2.defaultTargetUrl=http://localhost:4200/login
 application.authentication.oauth2.useReferer=false
 ```
 
-#### Personal Access Token
+### Name Parsing Strategy
+
+By default, the user first name and last name is parsed from the ID provider considering the format "Firstname Lastname".
+
+Suricate is also able to parse the first name and last name based on the case (upper/lower) with the following property: 
+
+```properties
+application.authentication.socialProvidersConfig.gitlab.nameCaseParse=true
+```
+
+## Personal Access Token
 
 It is possible to generate personal access tokens from the application. The following properties are used for the generation and verification:
 
@@ -150,7 +160,7 @@ Update the _checksumSecret_ with a different secret per environment.
 
 The _prefix_ is used by the application to identify the token type and parse it.
 
-## 📓 Custom configuration
+# 📓 Custom configuration
 
 To not modify the _application.yml_ file and the _application-DBMS.yml_ from the sources, it is recommended to create your own _application-custom.yml_ file outside of the project.
 
